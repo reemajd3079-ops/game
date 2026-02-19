@@ -1,17 +1,17 @@
 {
   "expo": {
-    "name": "My App",
-    "slug": "my-app",
+    "name": "Roulette Royale",
+    "slug": "roulette-royale",
     "version": "1.0.0",
-    "orientation": "portrait",
+    "orientation": "default",
     "icon": "./assets/images/icon.png",
-    "scheme": "myapp",
-    "userInterfaceStyle": "automatic",
+    "scheme": "rouletteroyale",
+    "userInterfaceStyle": "dark",
     "newArchEnabled": true,
     "splash": {
       "image": "./assets/images/splash-icon.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#0F0F1A"
     },
     "ios": {
       "supportsTablet": false,
